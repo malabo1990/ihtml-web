@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/fr/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — PDF interactif par page, mode Design Simple et flux visuel de pages","description":"IHTML 1.2 est disponible. Importez des PDF avec actions par page et visibilité automatique sans conditions, concevez plus vite avec le mode Design Simple, reliez vos pages par glisser-déposer et naviguez librement dans le Graphe d'états.","inLanguage":"fr","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/fr/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/fr/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>Aujourd'hui, <strong>4 décembre 2026</strong>, nous lançons <strong>IHTML 1.2</strong>. Cette version ajoute l'<strong>élément PDF interactif</strong>, le <strong>mode Design Simple</strong>, le <strong>flux visuel de pages</strong> et des améliorations majeures du <strong>Graphe d'états</strong>.</p>
 <p>Téléchargez-la gratuitement sur <a href="../../fr/downloads.html">Téléchargements</a> ou mettez à jour en un clic depuis <strong>Paramètres</strong>.</p>
 <h2>Nouvel élément PDF interactif</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-pdf.png" alt="Élément PDF interactif avec visibilité automatique par page sans conditions" loading="lazy" /><figcaption>Élément PDF interactif avec visibilité automatique par page sans conditions</figcaption></figure>
 <ul>
 <li><strong>Visible sur des pages PDF (sans conditions)</strong> : associez n'importe quel élément à des pages précises (<code>2</code>, <code>2, 4</code> ou <code>2-5</code>) pour l'afficher uniquement sur ces pages et le masquer automatiquement ailleurs.</li>
 <li><strong>Nouvelles actions PDF</strong> : <em>Aller à la page</em>, <em>Page suivante</em>, <em>Page précédente</em> et <em>Définir le zoom</em>.</li>
@@ -107,8 +111,11 @@
 <li><strong>Personnalisation et performance</strong> : couleurs personnalisables (fond PDF, barre, texte), option pour activer ou masquer les outils PDF natifs du navigateur et gestion mémoire fluide.</li>
 </ul>
 <h2>Mode Design Simple et Avancé</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-simple-design.png" alt="Nouveau mode Design Simple dans l’Inspecteur avec les contrôles essentiels" loading="lazy" /><figcaption>Nouveau mode Design Simple dans l’Inspecteur avec les contrôles essentiels</figcaption></figure>
 <p>Basculez entre <strong>Simple</strong> (contrôles essentiels adaptés au type d'élément, ombres, flou, keyframes) et <strong>Avancé</strong> (toutes les propriétés CSS) dans l'en-tête de l'Inspecteur.</p>
 <h2>Flux visuel de pages, Graphe d'états et multi-pages sans saut</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-page-flow.png" alt="Flux visuel de pages : glissez le nœud bleu + pour relier les écrans" loading="lazy" /><figcaption>Flux visuel de pages : glissez le nœud bleu + pour relier les écrans</figcaption></figure>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-state-graph.png" alt="Graphe d’états avec zoom au curseur, barre d’inspection et suppression rapide" loading="lazy" /><figcaption>Graphe d’états avec zoom au curseur, barre d’inspection et suppression rapide</figcaption></figure>
 <ul>
 <li>Glissez la poignée bleue <strong><code>+</code></strong> dans l'onglet <strong>Actions</strong> vers une autre page pour créer un lien visuellement.</li>
 <li><strong>Graphe d'états</strong> : zoom au curseur, déplacement illimité au clic milieu, cadrage (<code>⊡</code>), préréglages en 1 clic et suppression avec <code>×</code> ou <code>Suppr</code>.</li>

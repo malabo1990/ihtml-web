@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — PDF interactivo por páginas, Diseño Simple y Flujo visual de páginas","description":"Nueva versión 1.2 del editor IHTML. Importa documentos PDF con acciones por página y visibilidad automática sin condicionales, trabaja más rápido con el nuevo modo Diseño Simple, conecta páginas arrastrando un nodo y navega sin límites en el Panel Gráfico de estados.","inLanguage":"es","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>Hoy, <strong>4 de diciembre de 2026</strong>, lanzamos <strong>IHTML 1.2</strong>. Esta actualización incorpora el nuevo <strong>elemento PDF interactivo</strong>, un <strong>modo de Diseño Simple</strong> para trabajar con menos ruido visual, <strong>flujo visual de páginas</strong> y una mejora profunda en el <strong>Panel Gráfico de estados</strong> y la navegación multipágina.</p>
 <p>Si ya tienes IHTML instalado, la aplicación te avisará en <strong>Configuración</strong> para actualizar en un clic. Si todavía no lo tienes, descárgalo gratis desde <a href="../es/descargas.html">Descargar</a>.</p>
 <h2>Nuevo elemento PDF interactivo</h2>
+<figure class="post-figure"><img src="../assets/img/novedades-1-2-pdf.png" alt="Elemento PDF interactivo con visibilidad automática por página sin condicionales" loading="lazy" /><figcaption>Elemento PDF interactivo con visibilidad automática por página sin condicionales</figcaption></figure>
 <p>Ahora puedes <strong>importar documentos PDF</strong> directamente en tu proyecto (desde el panel <strong>Elementos → Media → PDF</strong>, el Inspector o arrastrando el archivo al lienzo) y conectarlos con cualquier elemento de tu diseño:</p>
 <ul>
 <li><strong>Visible en páginas PDF (sin condicionales)</strong>: selecciona cualquier texto, botón o imagen y elige en qué páginas del PDF debe mostrarse (por ejemplo <code>2</code>, <code>2, 4</code> o <code>2-5</code>). Se mostrará solo en esas páginas y se ocultará automáticamente en el resto.</li>
@@ -109,6 +113,7 @@
 <li><strong>Alto rendimiento</strong>: almacenamiento optimizado en memoria para mover, redimensionar y editar otros elementos con fluidez incluso con PDFs pesados.</li>
 </ul>
 <h2>Modo Diseño Simple y Avanzado</h2>
+<figure class="post-figure"><img src="../assets/img/novedades-1-2-simple-design.png" alt="Nuevo modo Diseño Simple en el Inspector con controles esenciales" loading="lazy" /><figcaption>Nuevo modo Diseño Simple en el Inspector con controles esenciales</figcaption></figure>
 <p>En la cabecera del Inspector ahora puedes alternar en un clic entre <strong>Simple</strong> y <strong>Avanzado</strong>:</p>
 <ul>
 <li>El modo <strong>Simple</strong> adapta los controles al tipo de elemento seleccionado (Página, Texto, Botón, Caja, Media o Vector) sin mostrar cientos de propiedades CSS.</li>
@@ -116,12 +121,14 @@
 <li>El modo <strong>Avanzado</strong> conserva el control completo de CSS y propiedades técnicas de siempre.</li>
 </ul>
 <h2>Flujo visual de páginas</h2>
+<figure class="post-figure"><img src="../assets/img/novedades-1-2-page-flow.png" alt="Flujo visual de páginas: arrastra el nodo azul + para conectar pantallas" loading="lazy" /><figcaption>Flujo visual de páginas: arrastra el nodo azul + para conectar pantallas</figcaption></figure>
 <p>Al abrir la pestaña <strong>Acciones</strong> con varias páginas, aparece una vista de prototipado para conectar pantallas visualmente:</p>
 <ul>
 <li>Arrastra el tirador azul <strong><code>+</code></strong> de cualquier botón o elemento hasta otra página del lienzo (o la lista lateral) para crear automáticamente una navegación <strong>Ir a página</strong>.</li>
 <li>Elimina conexiones en un clic con <code>×</code> o <code>Alt+clic</code>.</li>
 </ul>
 <h2>Panel Gráfico de estados y «Todas visibles» sin saltos</h2>
+<figure class="post-figure"><img src="../assets/img/novedades-1-2-state-graph.png" alt="Panel Gráfico de estados con zoom al cursor, barra inspectora y borrado rápido" loading="lazy" /><figcaption>Panel Gráfico de estados con zoom al cursor, barra inspectora y borrado rápido</figcaption></figure>
 <ul>
 <li><strong>Panel Gráfico profesional</strong>: zoom directo hacia el cursor con la rueda del ratón, movimiento libre sin límites con el clic medio, botón de encuadre total (<code>⊡</code>), barra inspectora inferior y plantillas en 1 clic (<strong>On / Off</strong>, <strong>Hover</strong>, <strong>Menú</strong>).</li>
 <li><strong>Eliminación rápida</strong>: borra nodos y conexiones con <code>×</code>, <code>Alt+clic</code> o las teclas <code>Supr</code> / <code>Backspace</code>.</li>

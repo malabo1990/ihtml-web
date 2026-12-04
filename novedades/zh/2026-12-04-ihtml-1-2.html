@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/zh/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — 交互式 PDF 页面联动、简洁设计模式与可视化页面流程","description":"IHTML 1.2 正式发布。新增支持按页联动动作与免条件自动显隐的 PDF 元素、简洁设计模式、拖拽连线的页面流程，以及无限平移缩放的状态图。","inLanguage":"zh","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/zh/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/zh/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>今天（<strong>2026年12月4日</strong>），我们正式发布 <strong>IHTML 1.2</strong>。本次更新带来全新的<strong>交互式 PDF 元素</strong>、<strong>简洁设计模式</strong>、<strong>可视化页面流程</strong>，以及<strong>状态图</strong>与多页面视图的全面升级。</p>
 <p>前往 <a href="../../zh/downloads.html">下载页面</a> 免费获取，或在应用内 <strong>设置</strong> 一键更新。</p>
 <h2>全新交互式 PDF 元素</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-pdf.png" alt="无需条件即可按页自动显隐的交互式 PDF 元素" loading="lazy" /><figcaption>无需条件即可按页自动显隐的交互式 PDF 元素</figcaption></figure>
 <ul>
 <li><strong>按 PDF 页码自动显示（无需条件）</strong>：为任意文本、按钮或图片指定页码（如 <code>2</code>、<code>2, 4</code> 或 <code>2-5</code>），即可自动仅在对应页面显示并在其他页面隐藏。</li>
 <li><strong>全新 PDF 动作</strong>：<em>跳转到页</em>、<em>下一页</em>、<em>上一页</em> 与 <em>设置缩放</em>。</li>
@@ -107,8 +111,11 @@
 <li><strong>自由配色与高性能</strong>：支持自定义 PDF 背景色、工具栏与文字颜色，可一键开关浏览器原生 PDF 工具栏，并采用轻量内存存储保证拖动流畅。</li>
 </ul>
 <h2>简洁与高级设计模式</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-simple-design.png" alt="检查器全新简洁设计模式，聚焦核心控件" loading="lazy" /><figcaption>检查器全新简洁设计模式，聚焦核心控件</figcaption></figure>
 <p>在检查器顶部一键切换 <strong>简洁</strong>（按元素类型精简控件、阴影、模糊与关键帧快捷操作）与 <strong>高级</strong>（完整 CSS 属性）。</p>
 <h2>可视化页面流程、状态图与无跳转多页视图</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-page-flow.png" alt="可视化页面流程：拖拽蓝色 + 手柄即可连接页面" loading="lazy" /><figcaption>可视化页面流程：拖拽蓝色 + 手柄即可连接页面</figcaption></figure>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-state-graph.png" alt="升级版状态图：光标缩放、底部检查栏与快捷删除" loading="lazy" /><figcaption>升级版状态图：光标缩放、底部检查栏与快捷删除</figcaption></figure>
 <ul>
 <li>在 <strong>动作</strong> 面板拖拽蓝色 <strong><code>+</code></strong> 手柄到另一页面，即可直观创建页面跳转。</li>
 <li><strong>状态图</strong>：滚轮光标缩放、中键无限平移、一键适配视图（<code>⊡</code>）、一键模板与 <code>×</code> / <code>Delete</code> 快捷删除。</li>

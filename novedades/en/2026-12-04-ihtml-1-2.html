@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/en/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — Interactive PDF by Page, Simple Design Mode & Visual Page Flow","description":"IHTML 1.2 is here. Import PDF documents with page-driven actions and zero-conditional visibility, work faster with the new Simple Design mode, wire pages visually by dragging a handle, and navigate the State Graph freely.","inLanguage":"en","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/en/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/en/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>Today, <strong>December 4, 2026</strong>, we are releasing <strong>IHTML 1.2</strong>. This update introduces the new <strong>interactive PDF element</strong>, a streamlined <strong>Simple Design mode</strong>, <strong>visual page flow</strong>, and major upgrades to the <strong>State Graph</strong> and multi-page navigation.</p>
 <p>If you already have IHTML installed, the app will notify you in <strong>Settings</strong> to update in one click. Otherwise, download it free from <a href="../../downloads.html">Downloads</a>.</p>
 <h2>New Interactive PDF Element</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-pdf.png" alt="Interactive PDF element with automatic page visibility without conditionals" loading="lazy" /><figcaption>Interactive PDF element with automatic page visibility without conditionals</figcaption></figure>
 <p>You can now <strong>import PDF documents</strong> straight into your canvas (from <strong>Elements → Media → PDF</strong>, the Inspector, or drag-and-drop) and connect them to any element in your project:</p>
 <ul>
 <li><strong>Visible on PDF pages (no conditionals needed)</strong>: select any text, button, or image and specify which PDF pages should show it (e.g. <code>2</code>, <code>2, 4</code>, or <code>2-5</code>). It automatically appears on those pages and hides on all others.</li>
@@ -109,18 +113,21 @@
 <li><strong>High performance</strong>: lightweight in-memory storage keeps dragging, resizing, and editing fast even with large PDFs.</li>
 </ul>
 <h2>Simple &amp; Advanced Design Modes</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-simple-design.png" alt="New Simple Design mode in the Inspector with streamlined controls" loading="lazy" /><figcaption>New Simple Design mode in the Inspector with streamlined controls</figcaption></figure>
 <p>Switch between <strong>Simple</strong> and <strong>Advanced</strong> right from the Inspector header:</p>
 <ul>
 <li><strong>Simple mode</strong> adapts contextually to the selected element (Page, Text, Button, Box, Media, or Vector) with crisp shadows, <strong>blur</strong>, direct drag-scrubbing, and one-click keyframe and reset controls.</li>
 <li><strong>Advanced mode</strong> keeps full access to every CSS and layout property.</li>
 </ul>
 <h2>Visual Page Flow</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-page-flow.png" alt="Visual Page Flow: drag the blue + handle to connect pages" loading="lazy" /><figcaption>Visual Page Flow: drag the blue + handle to connect pages</figcaption></figure>
 <p>When opening the <strong>Actions</strong> tab on a multi-page project, you can now connect pages visually:</p>
 <ul>
 <li>Drag the blue <strong><code>+</code></strong> handle from any element to another page on the canvas (or in the Pages sidebar) to create a <strong>Go to Page</strong> link automatically.</li>
 <li>Remove links in one click with <code>×</code> or <code>Alt+click</code>.</li>
 </ul>
 <h2>Upgraded State Graph &amp; Jump-Free Multi-Page View</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-state-graph.png" alt="Upgraded State Graph with cursor zoom, inline inspector bar, and quick delete" loading="lazy" /><figcaption>Upgraded State Graph with cursor zoom, inline inspector bar, and quick delete</figcaption></figure>
 <ul>
 <li><strong>State Graph</strong>: direct cursor-anchored wheel zoom, unlimited middle-click panning, Fit View (<code>⊡</code>), inline inspector bar, 1-click presets (<strong>On / Off</strong>, <strong>Hover</strong>, <strong>Menu</strong>), and instant deletion via <code>×</code>, <code>Alt+click</code>, or <code>Delete</code> / <code>Backspace</code>.</li>
 <li><strong>Show All Pages without jumping</strong>: clicking any page while all pages are visible activates it in place without re-centering the canvas — smooth even with dozens of pages.</li>

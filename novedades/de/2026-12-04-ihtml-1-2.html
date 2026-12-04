@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/de/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — Interaktives PDF pro Seite, Einfacher Design-Modus & Visueller Seitenfluss","description":"IHTML 1.2 ist da. Importiere PDFs mit seitenabhängigen Aktionen und automatischer Sichtbarkeit ohne Bedingungen, arbeite schneller im Einfachen Design-Modus, verbinde Seiten visuell und navigiere frei im Zustandsgraphen.","inLanguage":"de","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/de/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/de/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>Heute, am <strong>4. Dezember 2026</strong>, veröffentlichen wir <strong>IHTML 1.2</strong> mit dem neuen <strong>interaktiven PDF-Element</strong>, dem <strong>Einfachen Design-Modus</strong>, <strong>visuellem Seitenfluss</strong> und einem überarbeiteten <strong>Zustandsgraphen</strong>.</p>
 <p>Kostenlos herunterladen unter <a href="../../de/downloads.html">Downloads</a> oder direkt in den <strong>Einstellungen</strong> aktualisieren.</p>
 <h2>Neues interaktives PDF-Element</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-pdf.png" alt="Interaktives PDF-Element mit automatischer Seitensichtbarkeit ohne Bedingungen" loading="lazy" /><figcaption>Interaktives PDF-Element mit automatischer Seitensichtbarkeit ohne Bedingungen</figcaption></figure>
 <ul>
 <li><strong>Sichtbar auf PDF-Seiten (ohne Bedingungen)</strong>: Weise jedem Element gezielte Seiten zu (<code>2</code>, <code>2, 4</code> oder <code>2-5</code>) — es erscheint automatisch nur dort und wird auf allen anderen Seiten ausgeblendet.</li>
 <li><strong>Neue PDF-Aktionen</strong>: <em>Zu Seite springen</em>, <em>Nächste Seite</em>, <em>Vorherige Seite</em> und <em>Zoom setzen</em>.</li>
@@ -107,8 +111,11 @@
 <li><strong>Anpassbar &amp; schnell</strong>: Frei wählbare Farben für PDF-Hintergrund, Leiste und Text, Schalter für native Browser-PDF-Werkzeuge und flüssige Speicherverwaltung.</li>
 </ul>
 <h2>Einfacher &amp; Erweiterter Design-Modus</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-simple-design.png" alt="Neuer Einfacher Design-Modus im Inspektor mit den wichtigsten Steuerelementen" loading="lazy" /><figcaption>Neuer Einfacher Design-Modus im Inspektor mit den wichtigsten Steuerelementen</figcaption></figure>
 <p>Wechsle direkt im Inspektor zwischen <strong>Einfach</strong> (kontextbezogene Kernsteuerung, Schatten, Weichzeichner, Keyframes) und <strong>Erweitert</strong> (voller CSS-Umfang).</p>
 <h2>Visueller Seitenfluss, Zustandsgraph &amp; ruhige Mehrseitenansicht</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-page-flow.png" alt="Visueller Seitenfluss: Ziehe den blauen +-Punkt, um Seiten zu verbinden" loading="lazy" /><figcaption>Visueller Seitenfluss: Ziehe den blauen +-Punkt, um Seiten zu verbinden</figcaption></figure>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-state-graph.png" alt="Zustandsgraph mit Cursor-Zoom, Inspektionsleiste und Schnelllöschung" loading="lazy" /><figcaption>Zustandsgraph mit Cursor-Zoom, Inspektionsleiste und Schnelllöschung</figcaption></figure>
 <ul>
 <li>Ziehe den blauen <strong><code>+</code></strong>-Punkt im Tab <strong>Aktionen</strong> auf eine andere Seite, um Navigation visuell zu verbinden.</li>
 <li><strong>Zustandsgraph</strong>: Mausrad-Zoom zum Cursor, grenzenloses Verschieben per Mittelklick, Einpassen (<code>⊡</code>), 1-Klick-Vorlagen und Löschen mit <code>×</code> oder <code>Entf</code>.</li>

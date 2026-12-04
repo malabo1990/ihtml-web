@@ -124,6 +124,15 @@ function markdownToHtml(md) {
       i++;
       continue;
     }
+    const img = line.trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (img) {
+      closeList();
+      const alt = escapeHtml(img[1]);
+      const src = escapeHtml(img[2]);
+      out.push(`<figure class="post-figure"><img src="${src}" alt="${alt}" loading="lazy" />${alt ? `<figcaption>${alt}</figcaption>` : ''}</figure>`);
+      i++;
+      continue;
+    }
     const li = line.match(/^[-*]\s+(.*)$/);
     if (li) {
       if (!inList) {
@@ -222,6 +231,9 @@ const STYLE = `<style>
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>`;
 
 function head({ lang, title, desc, url, file, ogType, image, alternates, extra }) {
@@ -287,8 +299,10 @@ function postPageHtml(post, lang, langsOfPost) {
     publisher: { '@type': 'Organization', name: 'IHTML', logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/favicon.svg` } },
     mainEntityOfPage: url
   };
-  // Links "/ruta" del Markdown = relativos a la raíz del sitio.
-  const body = markdownToHtml(post.body).replace(/href="\/([^"]*)" target="_blank" rel="noopener"/g, (_, p) => `href="${rel(file, p)}"`);
+  // Links "/ruta" e imagenes "/assets/..." del Markdown = relativos a la raíz del sitio.
+  const body = markdownToHtml(post.body)
+    .replace(/href="\/([^"]*)" target="_blank" rel="noopener"/g, (_, p) => `href="${rel(file, p)}"`)
+    .replace(/src="\/([^"]*)"/g, (_, p) => `src="${rel(file, p)}"`);
   return `${head({
     lang,
     title: `${post.title} — ${t.name} IHTML`,

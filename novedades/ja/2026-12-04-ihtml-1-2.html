@@ -38,6 +38,9 @@
       .post-meta { color: var(--ink-3); font-size: 0.95rem; margin-top: -8px; margin-bottom: 24px; }
       .post-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
       .post-tags span { font-size: 0.8rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
+      .post-figure { margin: 22px 0 28px; }
+      .post-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); }
+      .post-figure figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 8px; text-align: center; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://ihtml.eu/novedades/ja/2026-12-04-ihtml-1-2.html#post","headline":"IHTML 1.2 — ページ連動PDF、シンプルデザインモード、ビジュアルページフロー","description":"IHTML 1.2をリリースしました。ページ連動アクションと条件不要の表示切替に対応したPDF要素、シンプルデザインモード、ドラッグで繋ぐページフロー、強化されたステートグラフを搭載。","inLanguage":"ja","datePublished":"2026-12-04","dateModified":"2026-12-04","url":"https://ihtml.eu/novedades/ja/2026-12-04-ihtml-1-2.html","isPartOf":{"@id":"https://ihtml.eu/#website"},"about":{"@id":"https://ihtml.eu/#software"},"author":{"@type":"Organization","name":"IHTML"},"publisher":{"@type":"Organization","name":"IHTML","logo":{"@type":"ImageObject","url":"https://ihtml.eu/assets/favicon.svg"}},"mainEntityOfPage":"https://ihtml.eu/novedades/ja/2026-12-04-ihtml-1-2.html"}</script>
   </head>
@@ -100,6 +103,7 @@
         <p>本日 <strong>2026年12月4日</strong>、<strong>IHTML 1.2</strong> をリリースしました。<strong>インタラクティブPDF要素</strong>、<strong>シンプルデザインモード</strong>、<strong>ビジュアルページフロー</strong>、および <strong>ステートグラフ</strong> の大幅な強化を含みます。</p>
 <p><a href="../../ja/downloads.html">ダウンロード</a>から無料で入手するか、アプリの <strong>設定</strong> からワンクリックで更新できます。</p>
 <h2>新しいインタラクティブPDF要素</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-pdf.png" alt="条件式なしでページ連動表示できるインタラクティブPDF要素" loading="lazy" /><figcaption>条件式なしでページ連動表示できるインタラクティブPDF要素</figcaption></figure>
 <ul>
 <li><strong>PDFページ連動表示（条件式不要）</strong>: 任意の要素にページ番号（例: <code>2</code>、<code>2, 4</code>、<code>2-5</code>）を指定するだけで、該当ページのみ自動で表示・非表示を切り替えます。</li>
 <li><strong>新しいPDFアクション</strong>: <em>ページへ移動</em>、<em>次のページ</em>、<em>前のページ</em>、<em>ズーム設定</em>。</li>
@@ -107,8 +111,11 @@
 <li><strong>カスタマイズと高速化</strong>: PDF背景・ツールバー・文字色のカラーピッカー対応、ブラウザ標準PDFツールのON/OFF切替、軽量メモリ管理による高速動作。</li>
 </ul>
 <h2>シンプル＆高度デザインモード</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-simple-design.png" alt="基本操作に絞ったインスペクターの新しいシンプルデザインモード" loading="lazy" /><figcaption>基本操作に絞ったインスペクターの新しいシンプルデザインモード</figcaption></figure>
 <p>インスペクター上部から <strong>シンプル</strong>（要素に応じた基本操作・影・ぼかし・キーフレーム）と <strong>高度</strong>（全CSSプロパティ）をワンクリックで切り替えられます。</p>
 <h2>ページフロー・ステートグラフ・ジャンプしない全ページ表示</h2>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-page-flow.png" alt="ビジュアルページフロー：青い + ハンドルをドラッグしてページを接続" loading="lazy" /><figcaption>ビジュアルページフロー：青い + ハンドルをドラッグしてページを接続</figcaption></figure>
+<figure class="post-figure"><img src="../../assets/img/novedades-1-2-state-graph.png" alt="カーソルズーム・インスペクターバー・即削除を備えたステートグラフ" loading="lazy" /><figcaption>カーソルズーム・インスペクターバー・即削除を備えたステートグラフ</figcaption></figure>
 <ul>
 <li><strong>アクション</strong>タブで青い <strong><code>+</code></strong> ハンドルを別ページへドラッグして遷移を視覚的に接続。</li>
 <li><strong>ステートグラフ</strong>: カーソル基準のホイールズーム、中クリックでの無制限パン、全体表示（<code>⊡</code>）、ワンクリックプリセット、<code>×</code> や <code>Delete</code> での即削除。</li>
