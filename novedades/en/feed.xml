@@ -6,6 +6,13 @@
     <description>IHTML updates: new releases, features and project news.</description>
     <language>en</language>
     <item>
+      <title>IHTML 1.2 — Interactive PDF by Page, Simple Design Mode &amp; Visual Page Flow</title>
+      <link>https://ihtml.eu/novedades/en/2026-12-04-ihtml-1-2.html</link>
+      <guid>https://ihtml.eu/novedades/en/2026-12-04-ihtml-1-2.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>IHTML 1.2 is here. Import PDF documents with page-driven actions and zero-conditional visibility, work faster with the new Simple Design mode, wire pages visually by dragging a handle, and navigate the State Graph freely.</description>
+    </item>
+    <item>
       <title>IHTML 1.1 — element connections, meshes with bones and hair with physics</title>
       <link>https://ihtml.eu/novedades/en/2026-11-20-ihtml-1-1.html</link>
       <guid>https://ihtml.eu/novedades/en/2026-11-20-ihtml-1-1.html</guid>
